@@ -36,7 +36,7 @@ docker compose -f docker-compose.dev.yml exec backend python manage.py createsup
 
 ## Equipo
 
-- Robles Robles Joan Daniel — 220052662
-- Rojas Poñe Demetrio — 221075011
+Arnez Fernande Fabio Alejandro	-221043721
+Calvimontes Vedia Miguel Angel	-217163191
 
 Materia: Taller de Grado INF511 — FICCT, UAGRM
